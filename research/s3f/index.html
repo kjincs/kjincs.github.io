@@ -4,45 +4,37 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>S3F/S3FNet &mdash; JinLab</title>
+  <meta name="description" content="S3F and S3FNet: a scalable parallel discrete-event simulation framework and network simulator integrated with virtual-time emulation.">
+  <link rel="canonical" href="https://kjincs.github.io/research/s3f/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dong (Kevin) Jin">
+  <meta property="og:title" content="S3F/S3FNet &mdash; JinLab">
+  <meta property="og:description" content="S3F and S3FNet: a scalable parallel discrete-event simulation framework and network simulator integrated with virtual-time emulation.">
+  <meta property="og:url" content="https://kjincs.github.io/research/s3f/">
+  <meta property="og:image" content="https://kjincs.github.io/research/s3f/s3f_arch.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <link rel="stylesheet" href="../../site.css">
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      font-size: 15px;
-      color: #073763;
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.6;
-    }
-    a { color: #073763; }
-    nav { margin-bottom: 28px; }
-    nav a { margin-right: 16px; font-weight: bold; text-decoration: none; }
-    nav a:hover { text-decoration: underline; }
-    h1 { font-size: 1.3em; margin: 0 0 16px 0; }
-    h2 { font-size: 1em; font-weight: bold; margin: 24px 0 4px 0; }
-    hr { border: none; border-top: 1px solid #073763; margin: 4px 0 12px 0; }
-    img { display: block; margin: 16px auto; max-width: 100%; }
-    ul { margin: 6px 0; padding-left: 20px; }
-    ul li { margin-bottom: 2px; }
-    ol { margin: 0; padding-left: 22px; }
-    ol li { margin-bottom: 8px; }
-    .award { font-weight: bold; }
-    .links a { margin-right: 8px; }
-  </style>
 </head>
-<body>
+<body class="centered-images">
+
+  <a class="skip-link" href="#main">Skip to main content</a>
 
   <nav class="site-nav" aria-label="Primary navigation">
     <a href="../../index.html">Home</a>
     <a href="../people.html">People</a>
     <a href="../index.html">Research</a>
     <a href="../project.html" aria-current="page">Projects</a>
+    <a href="../opening.html">Join Us</a>
     <a href="../../publication/index.html">Publications</a>
     <a href="../photo.html">Photos</a>
     <a href="https://scholar.google.com/citations?user=-ln1Vp0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
     <a href="../../cv/KevinJin_CV.pdf" target="_blank" rel="noopener">CV</a>
   </nav>
+
+  <main id="main">
 
   <h1>S3F/S3FNet</h1>
 
@@ -54,7 +46,7 @@
     <strong>S3FNet</strong> is a network simulator built on top of the S3F kernel. It is capable of creating communication network models with network devices (e.g., host, switch, and router) and layered protocols (e.g., TCP/IP, OpenFlow). We also expand its capacity by integrating the network simulator with the OpenVZ-based network emulation. Users can use emulation to represent the execution of critical software, and simulation to model an extensive ensemble of background computation and communication.
   </p>
 
-  <img src="s3f_arch.png" alt="S3FNet Architecture" width="400">
+  <img src="s3f_arch.png" alt="S3FNet Architecture" width="400" height="334">
 
   <h2>Main Features</h2>
   <hr>
@@ -64,7 +56,7 @@
     <li>Distributed emulation over TCP/IP networking</li>
     <li>Application lookahead (neural-network-based model)</li>
     <li>Simulation and emulation of OpenFlow-based software-defined networks (SDN)</li>
-    <li>A lightweight Linux-container-based virtual time system (<a href="https://github.com/littlepretty/VirtualTimeForMininet" target="_blank">source code</a>)
+    <li>A lightweight Linux-container-based virtual time system (<a href="https://github.com/littlepretty/VirtualTimeForMininet" target="_blank" rel="noopener">source code</a>)
       <ul>
         <li>Seamless integration of simulation and container-based emulation</li>
         <li>Temporal fidelity and scalability enhancement</li>
@@ -86,7 +78,7 @@
       A Distributed Virtual Time System on Embedded Linux for Evaluating Cyber-Physical Systems.
       <em>2019 ACM SIGSIM Conference on Principles of Advanced Discrete Simulation (PADS)</em>, June 2019.
       <span class="award">Best Paper Award</span>
-      <span class="links"><a href="https://www.dropbox.com/s/0p27cgulalqpdhw/pads2019-hannonA.pdf?dl=0">[pdf]</a></span>
+      <span class="links"><a href="https://www.dropbox.com/s/0p27cgulalqpdhw/pads2019-hannonA.pdf?dl=0" target="_blank" rel="noopener">[pdf]</a></span>
     </li>
     <li>
       Christopher Hannon, Jiaqi Yan and Dong Jin.
@@ -94,15 +86,15 @@
       <em>2016 ACM SIGSIM Conference on Principles of Advanced Discrete Simulation</em>, Banff, Canada, 2016.
       <span class="award">Finalist for the Best Paper Award; Best Poster Award</span>
       <span class="links">
-        <a href="https://www.dropbox.com/s/umru8ewtsa0k3ri/pads2016_DSSNet-hannon.pdf?dl=0">[pdf]</a>
-        <a href="https://github.com/annonch/dssnet" target="_blank">[source code]</a>
+        <a href="https://www.dropbox.com/s/umru8ewtsa0k3ri/pads2016_DSSNet-hannon.pdf?dl=0" target="_blank" rel="noopener">[pdf]</a>
+        <a href="https://github.com/annonch/dssnet" target="_blank" rel="noopener">[source code]</a>
       </span>
     </li>
     <li>
       Dong Jin and David Nicol.
       Parallel Simulation and Virtual-machine-based Emulation of Software-defined Networks.
       <em>ACM Transactions on Modeling and Computer Simulation (TOMACS)</em>, December 2015.
-      <span class="links"><a href="https://www.dropbox.com/s/ioyl0lmjlvlwhw5/jin_nicol_SDN_tomacs_2015.pdf?dl=0">[pdf]</a></span>
+      <span class="links"><a href="https://www.dropbox.com/s/ioyl0lmjlvlwhw5/jin_nicol_SDN_tomacs_2015.pdf?dl=0" target="_blank" rel="noopener">[pdf]</a></span>
     </li>
     <li>
       Jiaqi Yan and Dong Jin.
@@ -110,8 +102,8 @@
       <em>ACM SIGSIM Conference on Principles of Advanced Discrete Simulation</em>, London, UK, June 2015.
       <span class="award">Finalist for the Best Paper Award</span>
       <span class="links">
-        <a href="https://www.dropbox.com/s/wlcedqgl9utq69o/Yan_Jin_VirtualTime_PADS_2015.pdf?dl=0">[pdf]</a>
-        <a href="https://www.dropbox.com/s/aa9frnlidayhnoj/2015_PADS_Poster_Jiaqi.pdf?dl=0">[poster]</a>
+        <a href="https://www.dropbox.com/s/wlcedqgl9utq69o/Yan_Jin_VirtualTime_PADS_2015.pdf?dl=0" target="_blank" rel="noopener">[pdf]</a>
+        <a href="https://www.dropbox.com/s/aa9frnlidayhnoj/2015_PADS_Poster_Jiaqi.pdf?dl=0" target="_blank" rel="noopener">[poster]</a>
       </span>
     </li>
     <li>
@@ -119,18 +111,20 @@
       Virtual time integration of emulation and parallel simulation.
       <em>26th Workshop on Principles of Advanced and Distributed Simulation (PADS)</em>, Zhangjiajie, China, 2012, pp. 120&ndash;130.
       <span class="award">Best Paper Award</span>
-      <span class="links"><a href="https://www.dropbox.com/s/q3ze8thysps9q3w/pads2012.pdf?dl=0">[pdf]</a></span>
+      <span class="links"><a href="https://www.dropbox.com/s/q3ze8thysps9q3w/pads2012.pdf?dl=0" target="_blank" rel="noopener">[pdf]</a></span>
     </li>
     <li>
       David Nicol, Dong Jin, and Yuhao Zheng.
       S3F: The scalable simulation framework revisited.
       <em>2011 Winter Simulation Conference (WSC)</em>, Phoenix, AZ, December 2011, pp. 3283&ndash;3294.
-      <span class="links"><a href="https://www.dropbox.com/s/1ihvkecanqvn9mk/s3f-wsc11-final.pdf?dl=0">[pdf]</a></span>
+      <span class="links"><a href="https://www.dropbox.com/s/1ihvkecanqvn9mk/s3f-wsc11-final.pdf?dl=0" target="_blank" rel="noopener">[pdf]</a></span>
     </li>
   </ol>
 
+  </main>
+
   <footer class="site-footer">
-    <p>&copy; 2026 Dong (Kevin) Jin &middot; <a href="https://www.uark.edu/">University of Arkansas</a> &middot; <a href="https://scholar.google.com/citations?user=-ln1Vp0AAAAJ&amp;hl=en">Google Scholar</a></p>
+    <p>&copy; 2026 Dong (Kevin) Jin &middot; <a href="https://www.uark.edu/" target="_blank" rel="noopener">University of Arkansas</a> &middot; <a href="https://scholar.google.com/citations?user=-ln1Vp0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></p>
   </footer>
 
 </body>

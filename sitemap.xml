@@ -2,42 +2,77 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kjincs.github.io/</loc>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://kjincs.github.io/old_news.html</loc>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://kjincs.github.io/publication/</loc>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kjincs.github.io/research/</loc>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kjincs.github.io/research/opening.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kjincs.github.io/research/people.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kjincs.github.io/research/photo.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://kjincs.github.io/research/project.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kjincs.github.io/research/publication.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kjincs.github.io/research/report.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kjincs.github.io/research/s3f/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kjincs.github.io/research/smartgrid/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kjincs.github.io/research/sdn/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kjincs.github.io/research/DDDAS_Craft/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kjincs.github.io/research/quantum_network/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kjincs.github.io/research/secure_net_game/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
   </url>
 </urlset>

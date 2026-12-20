@@ -1,6 +1,261 @@
+/* ---------- Base layout (shared by every page) ---------- */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  color: #073763;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  line-height: 1.6;
+}
+
+a {
+  color: #073763;
+}
+
+h1 {
+  font-size: 1.3em;
+  margin: 0 0 16px 0;
+}
+
+h2 {
+  font-size: 1em;
+  font-weight: bold;
+  margin: 24px 0 4px 0;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #073763;
+  margin: 4px 0 12px 0;
+}
+
+ul {
+  margin: 6px 0;
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 2px;
+}
+
+ol {
+  margin: 0;
+  padding-left: 22px;
+}
+
+ol li {
+  margin-bottom: 8px;
+}
+
+figure {
+  margin: 20px 0;
+  text-align: center;
+}
+
+figcaption {
+  font-size: 0.9em;
+  margin-top: 6px;
+}
+
+.award,
+.tag {
+  font-weight: bold;
+}
+
+.links a {
+  margin-right: 8px;
+}
+
+/* ---------- Page-specific spacing ---------- */
+.people-page h1,
+.openings-page h1,
+.photo-page h1,
+.projects-page h1 {
+  margin-bottom: 20px;
+}
+
+.publication-page h1,
+.report-page h1 {
+  margin-bottom: 4px;
+}
+
+.publication-page h2,
+.report-page h2 {
+  margin-bottom: 8px;
+}
+
+.report-page ol li {
+  margin-bottom: 6px;
+}
+
+.centered-images img {
+  display: block;
+  margin: 16px auto;
+}
+
+/* ---------- Homepage header ---------- */
+.header {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.header img {
+  width: 155px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.header-info {
+  flex: 1;
+}
+
+.header-info h1 {
+  font-size: 1.4em;
+  margin: 0 0 6px 0;
+}
+
+.header-info p {
+  margin: 2px 0;
+}
+
+/* ---------- Components ---------- */
+.sponsors {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  margin-top: 8px;
+}
+
+.sponsors img {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+}
+
+.project-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.project-list > li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0;
+  padding: 10px 0;
+  border-bottom: 1px solid #d0daea;
+}
+
+.project-list > li:last-child {
+  border-bottom: none;
+}
+
+.project-list img {
+  width: 96px;
+  height: 64px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.project-list ul {
+  margin: 4px 0 0 0;
+  padding-left: 18px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+.gallery img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  border-radius: 4px;
+}
+
+.gallery .photo-uncropped img {
+  object-fit: contain;
+  object-position: center;
+}
+
+.gallery figcaption {
+  font-size: 0.9em;
+  margin-top: 6px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+.screenshots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.screenshots img {
+  width: 180px;
+  height: auto;
+}
+
+table.news {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table.news td {
+  vertical-align: top;
+  padding: 4px 8px 4px 0;
+}
+
+table.news td:first-child,
+table.news td:nth-child(2) {
+  white-space: nowrap;
+  width: 3em;
+}
+
+/* ---------- Site-wide refinements ---------- */
 html body {
   font-size: 17px;
   line-height: 1.65;
+}
+
+/* width/height attributes reserve space; keep the aspect ratio when CSS resizes */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 10;
+  padding: 8px 14px;
+  background: #073763;
+  color: #fff;
+  font-weight: bold;
+}
+
+.skip-link:focus {
+  left: 8px;
 }
 
 body h1,

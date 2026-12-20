@@ -4,54 +4,44 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Smart Grid Cyber Security and Resilience &mdash; JinLab</title>
+  <meta name="description" content="JinLab research on smart-grid cyber security and resilience: the DSSnet simulation and emulation testbed and SDN-based resilient grid architectures.">
+  <link rel="canonical" href="https://kjincs.github.io/research/smartgrid/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dong (Kevin) Jin">
+  <meta property="og:title" content="Smart Grid Cyber Security and Resilience &mdash; JinLab">
+  <meta property="og:description" content="JinLab research on smart-grid cyber security and resilience: the DSSnet simulation and emulation testbed and SDN-based resilient grid architectures.">
+  <meta property="og:url" content="https://kjincs.github.io/research/smartgrid/">
+  <meta property="og:image" content="https://kjincs.github.io/research/smartgrid/arch_sdn.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <link rel="stylesheet" href="../../site.css">
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      font-size: 15px;
-      color: #073763;
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.6;
-    }
-    a { color: #073763; }
-    nav { margin-bottom: 28px; }
-    nav a { margin-right: 16px; font-weight: bold; text-decoration: none; }
-    nav a:hover { text-decoration: underline; }
-    h1 { font-size: 1.3em; margin: 0 0 16px 0; }
-    h2 { font-size: 1em; font-weight: bold; margin: 24px 0 4px 0; }
-    hr { border: none; border-top: 1px solid #073763; margin: 4px 0 12px 0; }
-    figure { margin: 20px 0; text-align: center; }
-    figure img { max-width: 100%; }
-    figcaption { font-size: 0.9em; margin-top: 6px; }
-    ul { margin: 6px 0; padding-left: 20px; }
-    ul li { margin-bottom: 2px; }
-    ol { margin: 0; padding-left: 22px; }
-    ol li { margin-bottom: 8px; }
-    .award { font-weight: bold; }
-    .links a { margin-right: 8px; }
-  </style>
 </head>
 <body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
 
   <nav class="site-nav" aria-label="Primary navigation">
     <a href="../../index.html">Home</a>
     <a href="../people.html">People</a>
     <a href="../index.html">Research</a>
     <a href="../project.html" aria-current="page">Projects</a>
+    <a href="../opening.html">Join Us</a>
     <a href="../../publication/index.html">Publications</a>
     <a href="../photo.html">Photos</a>
     <a href="https://scholar.google.com/citations?user=-ln1Vp0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
     <a href="../../cv/KevinJin_CV.pdf" target="_blank" rel="noopener">CV</a>
   </nav>
 
+  <main id="main">
+
   <h1>Smart Grid Cyber Security and Resilience</h1>
 
   <h2>Modeling Methodologies and Testing/Evaluation Platform</h2>
   <hr>
   <p>
-    Research on various smart grid technologies requires high-fidelity experiments in realistic, large-scale settings. We are creating <a href="https://github.com/annonch/DSSnet" target="_blank">DSSNet</a>, a high-fidelity, highly scalable simulation and emulation platform for security evaluation in power grid control networks.
+    Research on various smart grid technologies requires high-fidelity experiments in realistic, large-scale settings. We are creating <a href="https://github.com/annonch/DSSnet" target="_blank" rel="noopener">DSSNet</a>, a high-fidelity, highly scalable simulation and emulation platform for security evaluation in power grid control networks.
   </p>
   <p>We have utilized the testbed to study various cyber attacks in the smart grid, including:</p>
   <ul>
@@ -61,12 +51,12 @@
   </ul>
 
   <figure>
-    <img src="dnp3_flooding.png" alt="Event buffer flooding attack" width="320">
+    <img src="dnp3_flooding.png" alt="Event buffer flooding attack" width="320" height="202">
     <figcaption>Event buffer flooding attack in SCADA systems</figcaption>
   </figure>
 
   <figure>
-    <img src="ami_trace_dos.png" alt="DDoS attack in AMI networks" width="320">
+    <img src="ami_trace_dos.png" alt="DDoS attack in AMI networks" width="320" height="291">
     <figcaption>c12.22 trace-service-based DDoS attack in AMI networks</figcaption>
   </figure>
 
@@ -76,13 +66,13 @@
     To build a resilient and secure smart grid in the face of growing cyber-attacks and human errors, we study an SDN-based communication network architecture for smart grid operations. We also leverage the global visibility, direct networking controllability, and programmability offered by SDN to investigate multiple security and resilience applications, e.g.:
   </p>
   <ul>
-    <li><strong>Self-healing PMU network</strong> (<a href="https://www.iit.edu/news/computer-science-professor-receives-best-paper-award-ieee" target="_blank">news on Best Paper Award</a>)</li>
+    <li><strong>Self-healing PMU network</strong> (<a href="https://www.iit.edu/news/computer-science-professor-receives-best-paper-award-ieee" target="_blank" rel="noopener">news on Best Paper Award</a>)</li>
     <li><strong>Real-time and uncertainty-aware network verification</strong></li>
     <li><strong>Context-aware intrusion detection</strong></li>
   </ul>
 
   <figure>
-    <img src="arch_sdn.jpg" alt="SDN-based smart grid architecture" width="400">
+    <img src="arch_sdn.jpg" alt="SDN-based smart grid architecture" width="400" height="255">
   </figure>
 
   <h2>Selected Publications</h2>
@@ -93,37 +83,39 @@
       Cyber-Resilience Enhancement of PMU Networks Using Software-Defined Networking.
       <em>2020 IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)</em>, November 2020.
       <span class="award">Best Paper Award</span>
-      <span class="links"><a href="https://www.dropbox.com/s/dddiw1goazvovt0/yanfeng_SmartGridComm_2020.pdf?dl=0">[pdf]</a></span>
+      <span class="links"><a href="https://www.dropbox.com/s/dddiw1goazvovt0/yanfeng_SmartGridComm_2020.pdf?dl=0" target="_blank" rel="noopener">[pdf]</a></span>
     </li>
     <li>
       Christopher Hannon, Jiaqi Yan, Dong Jin, and Yuan-An Liu.
       A Distributed Virtual Time System on Embedded Linux for Evaluating Cyber-Physical Systems.
       <em>2019 ACM SIGSIM Conference on Principles of Advanced Discrete Simulation (PADS)</em>, June 2019.
       <span class="award">Best Paper Award</span>
-      <span class="links"><a href="https://www.dropbox.com/s/0p27cgulalqpdhw/pads2019-hannonA.pdf?dl=0">[pdf]</a></span>
+      <span class="links"><a href="https://www.dropbox.com/s/0p27cgulalqpdhw/pads2019-hannonA.pdf?dl=0" target="_blank" rel="noopener">[pdf]</a></span>
     </li>
     <li>
       Christopher Hannon, Jiaqi Yan, Dong Jin, Chen Chen, and Jianhui Wang.
       Combining Simulation and Emulation Systems for Smart Grid Planning and Evaluation.
       <em>ACM Transactions on Modeling and Computer Simulation (TOMACS)</em>, August 2018.
-      <span class="links"><a href="https://www.dropbox.com/s/2ujmsabj4k8b4kw/a27-hannon.pdf?dl=0">[pdf]</a></span>
+      <span class="links"><a href="https://www.dropbox.com/s/2ujmsabj4k8b4kw/a27-hannon.pdf?dl=0" target="_blank" rel="noopener">[pdf]</a></span>
     </li>
     <li>
       Dong Jin, Zhiyi Li, Christopher Hannon, Chen Chen, Jianhui Wang, Mohammad Shahidehpour, and Cheol Won Lee.
       Towards a Cyber Resilient and Secure Microgrid Using Software-Defined Networking.
       <em>IEEE Transactions on Smart Grid</em>, Special section on Smart Grid Cyber-Physical Security, May 2017.
-      <span class="links"><a href="https://www.dropbox.com/s/xp487f41708spng/tsg_sdn_2017.pdf?dl=0">[pdf]</a></span>
+      <span class="links"><a href="https://www.dropbox.com/s/xp487f41708spng/tsg_sdn_2017.pdf?dl=0" target="_blank" rel="noopener">[pdf]</a></span>
     </li>
     <li>
       Hui Lin, Chen Chen, Jianhui Wang, Junjian Qi, Dong Jin, Zbigniew Kalbarczyk, and Ravishankar K. Iyer.
       Self-Healing Attack-Resilient PMU Network for Power System Operation.
       <em>IEEE Transactions on Smart Grid</em>, July 2016.
-      <span class="links"><a href="https://www.dropbox.com/s/7vmqeqj5dr378nd/self_healing_PMU_SDN_final.pdf?dl=0">[pdf]</a></span>
+      <span class="links"><a href="https://www.dropbox.com/s/7vmqeqj5dr378nd/self_healing_PMU_SDN_final.pdf?dl=0" target="_blank" rel="noopener">[pdf]</a></span>
     </li>
   </ol>
 
+  </main>
+
   <footer class="site-footer">
-    <p>&copy; 2026 Dong (Kevin) Jin &middot; <a href="https://www.uark.edu/">University of Arkansas</a> &middot; <a href="https://scholar.google.com/citations?user=-ln1Vp0AAAAJ&amp;hl=en">Google Scholar</a></p>
+    <p>&copy; 2026 Dong (Kevin) Jin &middot; <a href="https://www.uark.edu/" target="_blank" rel="noopener">University of Arkansas</a> &middot; <a href="https://scholar.google.com/citations?user=-ln1Vp0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></p>
   </footer>
 
 </body>
