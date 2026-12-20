@@ -49,6 +49,11 @@
       text-align: center;
     }
 
+    .gallery .photo-uncropped img {
+      object-fit: contain;
+      object-position: center;
+    }
+
     @media (max-width: 600px) {
       .gallery { grid-template-columns: 1fr; }
     }
@@ -98,9 +103,13 @@
       <img src="research_group_photo/2024.jpg" alt="Group photo 2024">
       <figcaption>2024</figcaption>
     </figure>
-    <figure>
+    <figure class="photo-uncropped">
       <img src="research_group_photo/2023.png" alt="Group photo 2023">
       <figcaption>2023</figcaption>
+    </figure>
+    <figure>
+      <img src="research_group_photo/2019_PADS.JPG" alt="JinLab group at ACM SIGSIM-PADS 2019">
+      <figcaption>2019 &mdash; ACM SIGSIM-PADS</figcaption>
     </figure>
     <figure>
       <img src="research_group_photo/2018.JPG" alt="Group photo 2018">
