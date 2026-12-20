@@ -1,62 +1,35 @@
-# Update the Website from `master_cv.docx`
+# Update the website from your CV
 
-Use this review-first workflow whenever `master_cv.docx` changes. The comparison
-tool only creates a report; it never edits, commits, or pushes the website.
+Keep `master_cv.docx` in a private folder outside this public repository. Use a
+private synced folder if you work on more than one computer. The website links
+to `cv/KevinJin_CV.pdf`, the public copy at a stable URL.
 
-## Quick start
+1. Pull the latest website version on the computer you are using. Replace the
+   private Word file with your latest CV.
+2. Open the website checkout in Codex and ask:
 
-1. Replace `/Users/dongjin/codex_projects/UArk_homepage/master_cv.docx` with the
-   latest CV.
-2. Open Terminal and run:
+   > Compare my latest private Word CV with the website. Show me numbered
+   > suggestions and wait for my approval before editing any pages.
+
+   Give Codex the file path. If the Word file is next to the repository folder,
+   run `make cv-check` from the checkout. For another location, run:
 
    ```bash
-   cd /Users/dongjin/codex_projects/UArk_homepage/website
-   make cv-check
+   make cv-check CV="/path/to/private/master_cv.docx"
    ```
 
-3. Open `CV_WEBSITE_DIFF.md` and review the numbered candidates:
-   - `C##`: CV content that may be missing or different on the website.
-   - `W##`: website content that may be absent or different in the CV.
-4. Tell Codex which IDs to apply. For example:
+3. Review `CV_WEBSITE_DIFF.md`. The local report is ignored by Git. Its
+   approximate matches are candidates for review. `C##` points to content in
+   the CV and `W##` points to content on the site. Keep intentional differences,
+   including the selected-publications list, the omitted Honors College Research
+   Grant, and the year-free NSF REU Fellowship entry.
+4. Tell Codex which items to apply. If you also want to refresh the public CV,
+   ask for a PDF export of the private Word file and review it with the local
+   webpage preview. In Word, export the **Document** without markup or comments
+   and save the approved PDF as `cv/KevinJin_CV.pdf`.
+5. When the preview and PDF look right, ask Codex to commit and push the approved
+   files. GitHub Pages will serve the updated PDF at the same URL.
 
-   > Apply C01, C03, and W02. Do not change the external CV PDF link. Show me a
-   > local preview and do not commit or push yet.
-
-5. Review the local preview. Request corrections if needed.
-6. When everything looks right, tell Codex:
-
-   > Commit and push the approved website changes.
-
-7. Allow a few minutes for GitHub Pages to publish the new version.
-
-## Important review rules
-
-- Treat the report as a checklist, not an instruction to synchronize everything.
-- The homepage should remain selective and concise; the CV is comprehensive.
-- The selected-publications page and full-publications page serve different
-  purposes.
-- Alumni wording, student status, awards, dates, and publication status deserve
-  manual review.
-- The Dropbox CV PDF link is maintained separately unless explicitly approved.
-- Never paste a GitHub token into chat. Git should reuse the token saved in the
-  macOS Keychain when pushing.
-
-## Direct script usage
-
-The convenient command is `make cv-check`. The equivalent direct command is:
-
-```bash
-python3 tools/compare_cv_to_website.py \
-  --cv ../master_cv.docx \
-  --site . \
-  --output CV_WEBSITE_DIFF.md
-```
-
-Use `python3 tools/compare_cv_to_website.py --help` for tuning options. The
-comparison is approximate and intentionally favors showing questionable items
-for human review rather than silently changing the site.
-
-## Reminder
-
-The repository README always displays the `make cv-check` reminder. A useful
-personal habit is: **replace the CV, then immediately run `make cv-check`**.
+A new computer only needs the website checkout and access to your private Word
+file. The report and editable CV stay out of commits. Before publishing the PDF,
+review it for any information you want to keep private.
